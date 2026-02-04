@@ -1,11 +1,15 @@
 ---
 name: context-guardian
-description: Automatically monitor chat context usage and seamlessly transfer sessions when approaching limits. Use for preventing context overflow, preserving work continuity, and maintaining conversation flow across session boundaries. Triggers when context reaches 75-85% capacity or user explicitly requests context management.
+description: v2.0 - Cross-session context monitoring! Automatically monitor ALL active sessions and seamlessly transfer when approaching limits. Prevents background cron failures and context overflow across any session. Use for preventing context overflow, preserving work continuity, and maintaining conversation flow across session boundaries. Triggers when ANY session reaches 75-85% capacity.
 ---
 
-# Context Guardian
+# Context Guardian v2.0
 
-Seamlessly manage OpenClaw session context limits by monitoring usage, detecting overflow risks, and automatically transferring to fresh sessions with full memory persistence.
+Seamlessly manage OpenClaw session context limits by monitoring ALL active sessions, detecting overflow risks across background/cron jobs, and automatically transferring to fresh sessions with full memory persistence.
+
+## 🆕 v2.0 Upgrade: Cross-Session Monitoring
+
+**MAJOR ENHANCEMENT**: Now monitors ALL sessions simultaneously via `sessions_list` instead of just current session. Prevents silent failures in background cron jobs and secondary sessions.
 
 ## Core Capabilities
 
